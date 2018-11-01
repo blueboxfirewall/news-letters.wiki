@@ -4,7 +4,7 @@
 
 Phishing is a fraudulent attempt to steal the usernames, passwords, credit card information and other confidential information by disguising as a trustworthy entity.
 
-Example: If you get an email from Microsoft requesting to change the password by clicking on a provided link. This could be a phishing attempt. Every key detail of the email will resemble as an original Microsoft email but if you observe closely, there will be certain key factors that are wrong.
+**_Example:_** If you get an email from Microsoft requesting to change the password by clicking on a provided link. This could be a phishing attempt. Every key detail of the email will resemble as an original Microsoft email but if you observe closely, there will be certain key factors that are wrong.
 
 **Things you need to look for:**
 1. Sender E-mail Address
