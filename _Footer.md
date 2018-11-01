@@ -1,0 +1,1 @@
+&copy; Blue Box firewall - 2018
